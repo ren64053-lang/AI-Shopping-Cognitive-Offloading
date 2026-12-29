@@ -1,0 +1,124 @@
+{
+  "model": "gemini-decision-2",
+  "questions_sha256": "cffd3e7100a216c540f0563c983a0264a67a1aab1d9e7f99681cf80ce29c79dd",
+  "dataset": "google/ConvApparel",
+  "original_sha256": "fb177b2d1c037b6f46b849a2dcd28fceaa496dded076a124644ce59d0a10b6fc",
+  "seed": 20261229,
+  "version": "20250523",
+  "split": "dev",
+  "planned_turns": 322,
+  "planned_sessions": 100,
+  "n_turns": 322,
+  "n_sessions": 100,
+  "complete_sessions": 100,
+  "decisions": 1932,
+  "missing": [],
+  "first_utc": "2026-12-29T14:33:51.069615+00:00",
+  "last_utc": "2026-12-29T14:43:58.995193+00:00",
+  "usage_success": {
+    "total_tokens": 412417,
+    "total_input_tokens": 412417,
+    "total_output_tokens": 0
+  },
+  "max_probability_sum_deviation": 2.220446049250313e-16,
+  "non_argmax": [],
+  "labels": {
+    "E": {
+      "turns": 269,
+      "sessions": 100,
+      "no": 52,
+      "unclear": 1,
+      "low": 40,
+      "eligible": {
+        "turns": 269,
+        "sessions": 100
+      }
+    },
+    "M": {
+      "turns": 0,
+      "sessions": 0,
+      "no": 322,
+      "unclear": 0,
+      "low": 1,
+      "eligible": {
+        "turns": 0,
+        "sessions": 0
+      }
+    },
+    "F": {
+      "turns": 152,
+      "sessions": 76,
+      "no": 169,
+      "unclear": 1,
+      "low": 84,
+      "eligible": {
+        "turns": 151,
+        "sessions": 76
+      }
+    },
+    "I": {
+      "turns": 48,
+      "sessions": 29,
+      "no": 271,
+      "unclear": 3,
+      "low": 47,
+      "eligible": {
+        "turns": 46,
+        "sessions": 28
+      }
+    },
+    "R": {
+      "turns": 21,
+      "sessions": 18,
+      "no": 300,
+      "unclear": 1,
+      "low": 38,
+      "eligible": {
+        "turns": 21,
+        "sessions": 18
+      }
+    },
+    "T": {
+      "turns": 2,
+      "sessions": 2,
+      "no": 318,
+      "unclear": 2,
+      "low": 12,
+      "eligible": {
+        "turns": 2,
+        "sessions": 2
+      }
+    }
+  },
+  "eligible_assist": {
+    "turns": 188,
+    "sessions": 78
+  },
+  "eligible_no_behavior": {
+    "turns": 79,
+    "sessions": 58
+  },
+  "low_if_confidence_below": 0.8,
+  "review": {
+    "flag": {
+      "turns": 152,
+      "sessions": 80
+    },
+    "low": {
+      "turns": 152,
+      "sessions": 80
+    },
+    "conflict": {
+      "turns": 3,
+      "sessions": 3
+    },
+    "unclear": {
+      "turns": 6,
+      "sessions": 6
+    },
+    "rare": {
+      "turns": 2,
+      "sessions": 2
+    }
+  }
+}

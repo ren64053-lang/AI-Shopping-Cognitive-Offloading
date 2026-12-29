@@ -1,0 +1,88 @@
+{
+  "original_sha256": "fb177b2d1c037b6f46b849a2dcd28fceaa496dded076a124644ce59d0a10b6fc",
+  "seed": 20261229,
+  "keyword_patterns_for_diagnostics_only": [
+    "\\b(?:remember|remind|recall|memorize|bookmark)\\b",
+    "\\b(?:compare|comparison|differences?|versus|vs|pros and cons)\\b",
+    "\\b(?:choose for me|pick for me|decide for me|which (?:one |of these )?(?:would|do|should|is|did) (?:you|i|the best)|your (?:top |personal )?(?:pick|choice|favorite)|which is better|you decide)\\b"
+  ],
+  "versions": {
+    "20250523": {
+      "sessions": 3110,
+      "turns": 10199,
+      "Y_available": 3067,
+      "complete_turns": 2733,
+      "Y_mean": 0.5846144572016759,
+      "zero_share": 786,
+      "one_share": 1310,
+      "strict_available": 2621,
+      "distinct_normalized_user_sequences": 2739,
+      "task_answered": 3034,
+      "agent": {
+        "bad": 638,
+        "good": 2472
+      },
+      "split_sessions": {
+        "main": 2810,
+        "dev": 100,
+        "test": 200
+      },
+      "split_turns": {
+        "main": 9225,
+        "dev": 322,
+        "test": 652
+      },
+      "split_Y": {
+        "main": 2775,
+        "dev": 98,
+        "test": 194
+      },
+      "status": {
+        "valid": 9620,
+        "no_feeling": 516,
+        "conflict": 63
+      },
+      "valid_sat": 5312,
+      "keyword_turns": {
+        "lex_memory": 2,
+        "lex_compare": 12,
+        "lex_judge": 8
+      }
+    },
+    "20250506": {
+      "sessions": 1036,
+      "turns": 4537,
+      "Y_available": 989,
+      "complete_turns": 808,
+      "Y_mean": 0.42054103912041224,
+      "zero_share": 296,
+      "one_share": 173,
+      "strict_available": 0,
+      "distinct_normalized_user_sequences": 1036,
+      "task_answered": 995,
+      "agent": {
+        "bad": 191,
+        "good": 845
+      },
+      "split_sessions": {
+        "early": 1036
+      },
+      "split_turns": {
+        "early": 4537
+      },
+      "split_Y": {
+        "early": 989
+      },
+      "status": {
+        "valid": 4058,
+        "no_feeling": 479
+      },
+      "valid_sat": 1669,
+      "keyword_turns": {
+        "lex_memory": 1,
+        "lex_compare": 13,
+        "lex_judge": 6
+      }
+    }
+  }
+}
